@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Full-Height Gradient Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,50:845EC2,100:00C9A7&height=280§ion=header&text=Dakshita%20Deepak%20Dekate&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=65&descSize=20" width="100%" />
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,50:845EC2,100:00C9A7&height=280§ion=header&text=Dakshita%20Dekate&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Developer&descAlignY=65&descSize=20" width="100%" />
 
 <br>
 
@@ -60,6 +60,3 @@
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakshitadekate-pixel&layout=compact&theme=radical" />
 
 </div>
-
-<!-- Full-Height Gradient Footer -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9A7,50:845EC2,100:FF6B6B&height=90§ion=footer" width="100%" />
