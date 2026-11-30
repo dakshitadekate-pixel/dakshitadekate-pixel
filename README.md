@@ -1,16 +1,16 @@
 <div align="center">
 
-# Full Stack Developer
+# Dakshita Deepak Dekate
+### Full Stack Developer
 
-**HTML • CSS • JavaScript • Python • Advanced Python • SQL • PostgreSQL • Django**
+*Full stack developer engaged and enthusiastic about finding real-world problems and building clean, practical solutions.*
+
+<br>
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-username)
 
 </div>
-
----
-
-### About Me
-
-I am a full stack developer building practical web applications and backend-driven tools, with most of my projects already built and published here on GitHub.
 
 ---
 
@@ -24,10 +24,4 @@ I am a full stack developer building practical web applications and backend-driv
 
 ### Published Projects
 
-Explore my repositories on this profile (`dakshitadekate-pixel`) to check out the projects I have already built and published.
-
----
-
-### Connect
-
-* **GitHub:** [dakshitadekate-pixel](https://github.com/dakshitadekate-pixel)
+Explore my repositories on this profile ([dakshitadekate-pixel](https://github.com/dakshitadekate-pixel)) to check out the projects I have built and published.
