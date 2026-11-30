@@ -1,12 +1,7 @@
 <div align="center">
 
-<!-- Colorful Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,50:845EC2,100:00C9A7&height=210§ion=header&text=Dakshita%20Deepak%20Dekate&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" width="100%" />
-
-<!-- Animated Typing Subtitle -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00C9A7¢er=true&vCenter=true&width=650&lines=Full+Stack+Developer+%7C+Python+%26+Django;Turning+Real-World+Problems+into+Clean+Code;Always+Building%2C+Learning+%26+Shipping" alt="Typing SVG" />
-</a>
+<!-- Full-Height Gradient Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,50:845EC2,100:00C9A7&height=280§ion=header&text=Dakshita%20Deepak%20Dekate&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=65&descSize=20" width="100%" />
 
 <br>
 
@@ -66,5 +61,5 @@
 
 </div>
 
-<!-- Colorful Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:845EC2,100:FF6B6B&height=110§ion=footer" width="100%" />
+<!-- Full-Height Gradient Footer -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9A7,50:845EC2,100:FF6B6B&height=90§ion=footer" width="100%" />
