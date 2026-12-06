@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.55" stop-color="#12261F"/>
+      <stop offset="1" stop-color="#1F6F50"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .name { animation: rise 1.2s ease-out both; }
+    .line { animation: grow 1.5s ease-out both; transform-origin: 600px 180px; }
+    .role { opacity: 0; animation: swap 9s infinite; }
+    .two { animation-delay: 3s; }
+    .three { animation-delay: 6s; }
+    .float { animation: float 6s ease-in-out infinite; }
+    .slow { animation-duration: 9s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes swap { 0% { opacity: 0; } 5%, 28% { opacity: 1; } 33%, 100% { opacity: 0; } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(22px); } }
+  </style>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <circle class="float" cx="110" cy="70" r="60" fill="#7EE2B8" opacity="0.10"/>
+  <circle class="float slow" cx="1080" cy="90" r="100" fill="#7EE2B8" opacity="0.10"/>
+  <circle class="float slow" cx="230" cy="260" r="30" fill="#7EE2B8" opacity="0.12"/>
+  <circle class="float" cx="960" cy="250" r="40" fill="#7EE2B8" opacity="0.12"/>
+
+  <text x="600" y="75" font-size="22" fill="#7EE2B8">&lt; Hello World /&gt;</text>
+  <text class="name" x="600" y="150" font-size="68" font-weight="700" fill="#FFFFFF">Dakshita Dekate</text>
+  <rect class="line" x="440" y="178" width="320" height="4" rx="2" fill="#7EE2B8"/>
+
+  <text class="role" x="600" y="230" font-size="28" fill="#E6EDF3">Computer Science Student</text>
+  <text class="role two" x="600" y="230" font-size="28" fill="#E6EDF3">Aspiring Full-Stack Developer</text>
+  <text class="role three" x="600" y="230" font-size="28" fill="#E6EDF3">AI Tools Builder</text>
+
+  <text x="600" y="282" font-size="17" fill="#C9D1D9">Nagpur, India  •  CSE 2025–2029</text>
+</svg>
