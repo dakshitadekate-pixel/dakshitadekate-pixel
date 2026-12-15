@@ -24,7 +24,7 @@
 
 ## 👩‍💻 About Me
 
-Hi, I'm **Dakshita**, a second-year **Computer Science Engineering** student and aspiring **Full-Stack Developer**. I enjoy building practical web applications, AI-powered tools and clean user experiences.
+Hi, I'm **Dakshita**, **Computer Science Engineering** student and aspiring **Full-Stack Developer**. I enjoy building practical web applications, AI-powered tools and clean user experiences.
 
 ```python
 dakshita = {
