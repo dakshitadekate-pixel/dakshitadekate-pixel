@@ -87,7 +87,7 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/rtxbby"><img src="https://streak-stats.demolab.com?user=rtxbby&theme=dark&hide_border=true" alt="GitHub contribution streak" /></a>
+<a href="https://github.com/dakshitadekate-pixel"><img src="https://streak-stats.demolab.com?user=dakshitadekate-pixel&theme=dark&hide_border=true" alt="GitHub contribution streak" /></a>
 
 </div>
 
