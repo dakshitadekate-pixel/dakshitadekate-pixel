@@ -8,7 +8,6 @@
 
 <a href="https://www.linkedin.com/in/dakshitadekate/"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-1F6F50?style=for-the-badge&labelColor=161B22" alt="LinkedIn" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dakshitadekate@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_Me-1F6F50?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="Gmail" /></a>
-<a href="https://github.com/rtxbby?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-1F6F50?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="GitHub Repositories" /></a>
 
 <p>
 <a href="#about"><b>About</b></a> &nbsp;•&nbsp;
